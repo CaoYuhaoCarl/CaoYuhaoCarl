@@ -5,14 +5,14 @@ I grow practical AI-agent systems for learning, knowledge work, and developer wo
 - 🌿 Exploring: Agent
 - 🤝 Open source: [OpenClaw](https://github.com/openclaw/openclaw) contributor — [PR #74465](https://github.com/openclaw/openclaw/pull/74465#event-24999551397) merged and included in `v2026.4.29`
 - 🤝 Open source: [SAG Wiki](https://github.com/Zleap-AI/SAG-Wiki) contributor — [PR #57](https://github.com/Zleap-AI/SAG-Wiki/pull/57) merged into main via [#79](https://github.com/Zleap-AI/SAG-Wiki/pull/79) and included in `v0.2.9`
-- 🤝 Open source: [Claudian](https://github.com/YishenTu/claudian) contributor. Co-authored the [Claude session history fix in PR #2314](https://github.com/YishenTu/claudian/pull/2314).
+- 🤝 Open source: [Claudian](https://github.com/YishenTu/claudian) contributor - fix proposed in [PR #2312](https://github.com/YishenTu/claudian/pull/2312) and merged into `main` via [#2314](https://github.com/YishenTu/claudian/pull/2314).
 
 ---
 
 ## Contribution
 
 <p align="center">
-  <a href="https://github.com/openclaw/openclaw"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/openclaw-card-outline-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/openclaw-card-outline-light.png"><img src="./assets/openclaw-card-outline-light.png" alt="OpenClaw contribution card" width="244"></picture></a>&nbsp;&nbsp;<a href="https://github.com/Zleap-AI/SAG-Wiki"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sag-wiki-card-outline-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/sag-wiki-card-outline-light.png"><img src="./assets/sag-wiki-card-outline-light.png" alt="SAG Wiki contribution card" width="244"></picture></a>&nbsp;&nbsp;<a href="https://github.com/YishenTu/claudian"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/claudian-card-outline-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/claudian-card-outline-light.png"><img src="./assets/claudian-card-outline-light.png" alt="Claudian contribution card, co-author of PR #2314" width="244"></picture></a>
+  <a href="https://github.com/openclaw/openclaw"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/openclaw-card-outline-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/openclaw-card-outline-light.png"><img src="./assets/openclaw-card-outline-light.png" alt="OpenClaw contribution card" width="244"></picture></a>&nbsp;&nbsp;<a href="https://github.com/Zleap-AI/SAG-Wiki"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sag-wiki-card-outline-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/sag-wiki-card-outline-light.png"><img src="./assets/sag-wiki-card-outline-light.png" alt="SAG Wiki contribution card" width="244"></picture></a>&nbsp;&nbsp;<a href="https://github.com/YishenTu/claudian"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/claudian-card-outline-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/claudian-card-outline-light.png"><img src="./assets/claudian-card-outline-light.png" alt="Claudian contribution card, PR #2312 · Unreleased" width="244"></picture></a>
 </p>
 
 ---
