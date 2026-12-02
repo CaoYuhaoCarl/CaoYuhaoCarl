@@ -1,6 +1,6 @@
 # AI agents for learning and knowledge work
 
-I build [SeedX](https://github.com/CaoYuhaoCarl/seedx) for guided learning and [WikiX](https://github.com/CaoYuhaoCarl/wikix) for connected notes.
+I grow practical AI-agent systems for learning, knowledge work, and developer workflows.
 
 <a name="contribution"></a>
 
