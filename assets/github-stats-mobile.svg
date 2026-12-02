@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" role="img" aria-labelledby="title description" viewBox="0 0 336 578" height="578">
+  <title id="title">GitHub Stats for CaoYuhaoCarl, year to 2026-12-02</title>
+  <desc id="description">Monthly contributions: Jan 4, Feb 8, Mar 97, Apr 155, May 194, Jun 123, Jul 16, Aug 75, Sep 13, Oct 86, Nov 307, Dec 62. Public owned non-fork repositories and 2026 default-branch commits by repository primary language: TypeScript: 16 repositories, 27 commits, Python: 9 repositories, 178 commits, HTML: 2 repositories, 45 commits, Jupyter Notebook: 2 repositories, 11 commits, JavaScript: 2 repositories, 10 commits, CSS: 1 repositories, 1 commits, Unclassified: 3 repositories, 29 commits.</desc>
+  <style>
+  svg { --ink:#1f2933; --muted:#576574; --rule:#d9e0e7; --activity:#578a7a; --peak:#14755a; --repos:#537fa5; --commits:#399279; --partial:#c1dbcf; --rail:#eef2f4; }
+  text { fill:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; }
+  .muted { fill:var(--muted); } .strong { font-weight:650; } .num { font-variant-numeric:tabular-nums; }
+  @media (prefers-color-scheme:dark) {
+    svg { --ink:#edf1f4; --muted:#a1acb8; --rule:#303b46; --activity:#77ac98; --peak:#7adab4; --repos:#7ca9d1; --commits:#72bca3; --partial:#426b59; --rail:#202a34; }
+  }
+</style>
+  <text x="14" y="26" font-size="19" class="strong" text-anchor="start">Contribution activity</text>
+  <text x="14" y="48" font-size="12" class="muted" text-anchor="start">Jan 1 – Dec 2, 2026</text>
+  <text x="14" y="100" font-size="45" class="strong num" text-anchor="start" letter-spacing="-2">1,140</text>
+  <text x="14" y="119" font-size="16" class="" text-anchor="start">contributions</text>
+  <text x="322" y="118" font-size="12" class="muted" text-anchor="end">154 active days</text>
+  <line x1="39" x2="322" y1="220.0" y2="220.0" stroke="var(--rule)" />
+  <text x="33" y="223.0" font-size="10" class="muted num" text-anchor="end">0</text>
+  <line x1="39" x2="322" y1="186.1738912553245" y2="186.1738912553245" stroke="var(--rule)" />
+  <text x="33" y="189.17" font-size="10" class="muted num" text-anchor="end">150</text>
+  <line x1="39" x2="322" y1="152.34778251064898" y2="152.34778251064898" stroke="var(--rule)" />
+  <text x="33" y="155.35" font-size="10" class="muted num" text-anchor="end">300</text>
+  <g>
+    <title>Jan: 4 contributions</title>
+    <rect x="43.48" y="219.1" width="14.62" height="0.9" rx="0.45" fill="var(--activity)" />
+  </g>
+  <text x="50.79" y="237" font-size="10" class="muted" text-anchor="middle">Jan</text>
+  <g>
+    <title>Feb: 8 contributions</title>
+    <rect x="67.06" y="218.2" width="14.62" height="1.8" rx="0.9" fill="var(--activity)" />
+  </g>
+  <g>
+    <title>Mar: 97 contributions</title>
+    <rect x="90.65" y="198.13" width="14.62" height="21.87" rx="2" fill="var(--activity)" />
+  </g>
+  <text x="97.96" y="237" font-size="10" class="muted" text-anchor="middle">Mar</text>
+  <g>
+    <title>Apr: 155 contributions</title>
+    <rect x="114.23" y="185.05" width="14.62" height="34.95" rx="2" fill="var(--activity)" />
+  </g>
+  <g>
+    <title>May: 194 contributions</title>
+    <rect x="137.81" y="176.25" width="14.62" height="43.75" rx="2" fill="var(--activity)" />
+  </g>
+  <text x="145.12" y="237" font-size="10" class="muted" text-anchor="middle">May</text>
+  <g>
+    <title>Jun: 123 contributions</title>
+    <rect x="161.4" y="192.26" width="14.62" height="27.74" rx="2" fill="var(--activity)" />
+  </g>
+  <g>
+    <title>Jul: 16 contributions</title>
+    <rect x="184.98" y="216.39" width="14.62" height="3.61" rx="1.8" fill="var(--activity)" />
+  </g>
+  <text x="192.29" y="237" font-size="10" class="muted" text-anchor="middle">Jul</text>
+  <g>
+    <title>Aug: 75 contributions</title>
+    <rect x="208.56" y="203.09" width="14.62" height="16.91" rx="2" fill="var(--activity)" />
+  </g>
+  <g>
+    <title>Sep: 13 contributions</title>
+    <rect x="232.15" y="217.07" width="14.62" height="2.93" rx="1.47" fill="var(--activity)" />
+  </g>
+  <text x="239.46" y="237" font-size="10" class="muted" text-anchor="middle">Sep</text>
+  <g>
+    <title>Oct: 86 contributions</title>
+    <rect x="255.73" y="200.61" width="14.62" height="19.39" rx="2" fill="var(--activity)" />
+  </g>
+  <g>
+    <title>Nov: 307 contributions</title>
+    <rect x="279.31" y="150.77" width="14.62" height="69.23" rx="2" fill="var(--peak)" />
+  </g>
+  <text x="286.62" y="145.77" font-size="11" class="strong num" text-anchor="middle">307</text>
+  <text x="286.62" y="237" font-size="10" class="muted" text-anchor="middle">Nov</text>
+  <g>
+    <title>Dec 1–2: 62 contributions</title>
+    <rect x="302.9" y="206.02" width="14.62" height="13.98" rx="2" fill="var(--partial)" />
+  </g>
+  <text x="310.21" y="201.02" font-size="11" class="strong num" text-anchor="middle">62</text>
+  <text x="310.21" y="237" font-size="10" class="muted" text-anchor="middle">Dec*</text>
+  <text x="322" y="256" font-size="11" class="muted" text-anchor="end">* Dec 1–2 only</text>
+  <line x1="14" x2="322" y1="270" y2="270" stroke="var(--rule)" />
+  <text x="14" y="301" font-size="20" class="strong" text-anchor="start">Languages</text>
+  <text x="14" y="322" font-size="13" class="muted" text-anchor="start">35 public, non-fork repositories</text>
+  <text x="14" y="348" font-size="11" class="muted" text-anchor="start">Primary language</text>
+  <text x="133" y="348" font-size="11" class="muted" text-anchor="start">Repos</text>
+  <text x="228" y="348" font-size="11" class="muted" text-anchor="start">Commits</text>
+  <text x="14" y="369" font-size="12" class="" text-anchor="start">TypeScript</text>
+  <rect x="133" y="362" width="52" height="5" rx="2.5" fill="var(--rail)" />
+  <rect x="133" y="362" width="52.0" height="5" rx="2.5" fill="var(--repos)" />
+  <text x="211" y="369" font-size="12" class="num" text-anchor="end">16</text>
+  <rect x="228" y="362" width="66.32" height="5" rx="2.5" fill="var(--rail)" />
+  <rect x="228" y="362" width="10.06" height="5" rx="2.5" fill="var(--commits)" />
+  <text x="322" y="369" font-size="12" class="num" text-anchor="end">27</text>
+  <text x="14" y="393" font-size="12" class="" text-anchor="start">Python</text>
+  <rect x="133" y="386" width="52" height="5" rx="2.5" fill="var(--rail)" />
+  <rect x="133" y="386" width="29.25" height="5" rx="2.5" fill="var(--repos)" />
+  <text x="211" y="393" font-size="12" class="num" text-anchor="end">9</text>
+  <rect x="228" y="386" width="66.32" height="5" rx="2.5" fill="var(--rail)" />
+  <rect x="228" y="386" width="66.32" height="5" rx="2.5" fill="var(--commits)" />
+  <text x="322" y="393" font-size="12" class="num" text-anchor="end">178</text>
+  <text x="14" y="417" font-size="12" class="" text-anchor="start">HTML</text>
+  <rect x="133" y="410" width="52" height="5" rx="2.5" fill="var(--rail)" />
+  <rect x="133" y="410" width="6.5" height="5" rx="2.5" fill="var(--repos)" />
+  <text x="211" y="417" font-size="12" class="num" text-anchor="end">2</text>
+  <rect x="228" y="410" width="66.32" height="5" rx="2.5" fill="var(--rail)" />
+  <rect x="228" y="410" width="16.77" height="5" rx="2.5" fill="var(--commits)" />
+  <text x="322" y="417" font-size="12" class="num" text-anchor="end">45</text>
+  <text x="14" y="441" font-size="12" class="" text-anchor="start" textLength="109" lengthAdjust="spacingAndGlyphs">Jupyter Notebook</text>
+  <rect x="133" y="434" width="52" height="5" rx="2.5" fill="var(--rail)" />
+  <rect x="133" y="434" width="6.5" height="5" rx="2.5" fill="var(--repos)" />
+  <text x="211" y="441" font-size="12" class="num" text-anchor="end">2</text>
+  <rect x="228" y="434" width="66.32" height="5" rx="2.5" fill="var(--rail)" />
+  <rect x="228" y="434" width="4.1" height="5" rx="2.05" fill="var(--commits)" />
+  <text x="322" y="441" font-size="12" class="num" text-anchor="end">11</text>
+  <text x="14" y="465" font-size="12" class="" text-anchor="start">JavaScript</text>
+  <rect x="133" y="458" width="52" height="5" rx="2.5" fill="var(--rail)" />
+  <rect x="133" y="458" width="6.5" height="5" rx="2.5" fill="var(--repos)" />
+  <text x="211" y="465" font-size="12" class="num" text-anchor="end">2</text>
+  <rect x="228" y="458" width="66.32" height="5" rx="2.5" fill="var(--rail)" />
+  <rect x="228" y="458" width="3.73" height="5" rx="1.86" fill="var(--commits)" />
+  <text x="322" y="465" font-size="12" class="num" text-anchor="end">10</text>
+  <text x="14" y="489" font-size="12" class="" text-anchor="start">CSS</text>
+  <rect x="133" y="482" width="52" height="5" rx="2.5" fill="var(--rail)" />
+  <rect x="133" y="482" width="3.25" height="5" rx="1.62" fill="var(--repos)" />
+  <text x="211" y="489" font-size="12" class="num" text-anchor="end">1</text>
+  <rect x="228" y="482" width="66.32" height="5" rx="2.5" fill="var(--rail)" />
+  <rect x="228" y="482" width="0.37" height="5" rx="0.19" fill="var(--commits)" />
+  <text x="322" y="489" font-size="12" class="num" text-anchor="end">1</text>
+  <text x="14" y="513" font-size="12" class="" text-anchor="start">Unclassified</text>
+  <rect x="133" y="506" width="52" height="5" rx="2.5" fill="var(--rail)" />
+  <rect x="133" y="506" width="9.75" height="5" rx="2.5" fill="var(--repos)" />
+  <text x="211" y="513" font-size="12" class="num" text-anchor="end">3</text>
+  <rect x="228" y="506" width="66.32" height="5" rx="2.5" fill="var(--rail)" />
+  <rect x="228" y="506" width="10.8" height="5" rx="2.5" fill="var(--commits)" />
+  <text x="322" y="513" font-size="12" class="num" text-anchor="end">29</text>
+  <text x="14" y="552" font-size="11" class="muted" text-anchor="start">Commits in 2026 by the profile owner, on default</text>
+  <text x="14" y="567" font-size="11" class="muted" text-anchor="start">branches, grouped by repository primary language.</text>
+</svg>

@@ -1,0 +1,35 @@
+name: Update GitHub Stats
+
+on:
+  schedule:
+    - cron: "43 0 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: profile-readme-writes
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Render profile statistics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_profile_stats.py "$GITHUB_REPOSITORY_OWNER"
+      - name: Publish updated charts
+        run: |
+          git add -- assets/github-stats-desktop.svg assets/github-stats-mobile.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh GitHub Stats charts"
+          git push origin HEAD:main

@@ -33,18 +33,18 @@ I grow practical AI-agent systems for learning, knowledge work, and developer wo
 
 ---
 
+<a name="github-stats"></a>
+
 <details>
 <summary><b>GitHub Stats</b></summary>
 
 <br>
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/CaoYuhaoCarl/CaoYuhaoCarl/main/profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub profile details card" />
-
-<img src="https://raw.githubusercontent.com/CaoYuhaoCarl/CaoYuhaoCarl/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repositories per language card" />
-<img src="https://raw.githubusercontent.com/CaoYuhaoCarl/CaoYuhaoCarl/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most commit language card" />
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/github-stats-mobile.svg">
+    <img src="./assets/github-stats-desktop.svg" alt="Monthly GitHub contributions this year, plus public non-fork repositories and authored default-branch commits by primary language.">
+  </picture>
+</p>
 
 </details>
