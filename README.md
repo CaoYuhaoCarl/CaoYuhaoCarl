@@ -12,13 +12,11 @@ I grow practical AI-agent systems for learning, knowledge work, and developer wo
 
 ## Contribution
 
-<p align="center">
-  <a href="https://github.com/openclaw/openclaw"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/openclaw-card-outline-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/openclaw-card-outline-light.png"><img src="./assets/openclaw-card-outline-light.png" alt="OpenClaw contribution card" width="244"></picture></a>&nbsp;
-  <a href="https://github.com/Zleap-AI/SAG-Wiki"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sag-wiki-card-outline-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/sag-wiki-card-outline-light.png"><img src="./assets/sag-wiki-card-outline-light.png" alt="SAG Wiki contribution card" width="244"></picture></a>
-</p>
-<p align="center">
-  <a href="https://github.com/YishenTu/claudian"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/claudian-card-outline-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/claudian-card-outline-light.png"><img src="./assets/claudian-card-outline-light.png" alt="Claudian contribution card, PR #2312 · Unreleased" width="244"></picture></a>&nbsp;
-  <a href="https://github.com/google-labs-code/stitch-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stitch-skills-card-outline-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/stitch-skills-card-outline-light.png"><img src="./assets/stitch-skills-card-outline-light.png" alt="Stitch Design Skills contribution, PR #126 merged into main" width="244"></picture></a>
+<p>
+  <a href="https://github.com/openclaw/openclaw/pull/74465"><img src="./assets/openclaw-contribution.svg" width="23%" height="88" alt="OpenClaw, PR #74465"></a>
+  <a href="https://github.com/Zleap-AI/SAG-Wiki/pull/57"><img src="./assets/sag-wiki-contribution.svg" width="23%" height="88" alt="SAG Wiki, PR #57"></a>
+  <a href="https://github.com/YishenTu/claudian/pull/2312"><img src="./assets/claudian-contribution.svg" width="23%" height="88" alt="Claudian, PR #2312"></a>
+  <a href="https://github.com/google-labs-code/stitch-skills/pull/126"><img src="./assets/stitch-skills-contribution.svg" width="23%" height="88" alt="Stitch Skills, PR #126"></a>
 </p>
 
 ---
