@@ -14,19 +14,3 @@ I grow practical AI-agent systems for learning, knowledge work, and developer wo
   <a href="https://github.com/Zleap-AI/SAG-Wiki/pull/57" title="SAG Wiki · PR #57"><picture><source media="(max-width: 374px)" srcset="./assets/contributions/sag-wiki-small.svg"><source media="(max-width: 900px)" srcset="./assets/contributions/sag-wiki-medium.svg"><img alt="SAG Wiki, PR #57" src="./assets/contributions/sag-wiki-wide.svg"></picture></a>
   <a href="https://github.com/HKUDS/DeepTutor/pull/3005" title="DeepTutor · PR #3005"><picture><source media="(max-width: 374px)" srcset="./assets/contributions/deeptutor-small.svg"><source media="(max-width: 900px)" srcset="./assets/contributions/deeptutor-medium.svg"><img alt="DeepTutor, PR #3005" src="./assets/contributions/deeptutor-wide.svg"></picture></a>
 </p>
-
-<a name="github-stats"></a>
-
-<details>
-<summary><b>GitHub Stats</b></summary>
-
-<br>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 700px)" srcset="./assets/github-stats-mobile.svg">
-    <img src="./assets/github-stats-desktop.svg" alt="Monthly GitHub contributions this year, plus public non-fork repositories and authored default-branch commits by primary language.">
-  </picture>
-</p>
-
-</details>
