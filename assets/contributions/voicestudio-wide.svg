@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="40" viewBox="0 0 122 40">
+  <title>VoiceStudio · Pull request #4891</title>
+  <!-- Official icon: https://github.com/debpalash/VoiceStudio/blob/7800484443395897980abd7015159ead656706ab/docs/logo.svg -->
+  <style>text{fill:#24292f;font:600 14px Arial,sans-serif}@media(prefers-color-scheme:dark){text{fill:#e6edf3}}</style>
+  <svg x="0" y="6" width="28" height="28" viewBox="2 2 60 60">
+    <defs>
+      <linearGradient id="vs-tile" x1="7" y1="4" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#211B2B"/>
+        <stop offset="1" stop-color="#120F18"/>
+      </linearGradient>
+      <radialGradient id="vs-warmth" cx="0" cy="0" r="1" gradientTransform="translate(49 13) rotate(132) scale(42)" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#6A2D4C" stop-opacity="0.44"/>
+        <stop offset="1" stop-color="#6A2D4C" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="vs-voice" x1="7" y1="18" x2="59" y2="46" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#FFD0DB"/>
+        <stop offset="0.5" stop-color="#F47FA3"/>
+        <stop offset="1" stop-color="#F7AE73"/>
+      </linearGradient>
+    </defs>
+    <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#vs-tile)"/>
+    <rect x="2.5" y="2.5" width="59" height="59" rx="14.5" fill="url(#vs-warmth)" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <path d="M6 34c4 0 5-7 9-7 5 0 4 14 9 14 5 0 4-23 9-23s4 28 9 28 4-21 9-21c4 0 5 9 8 9" fill="none" stroke="url(#vs-voice)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M50 9c.7 4.3 3.7 7.3 8 8-4.3.7-7.3 3.7-8 8-.7-4.3-3.7-7.3-8-8 4.3-.7 7.3-3.7 8-8Z" fill="#FFE5B5"/>
+  </svg>
+  <text x="34" y="25">VoiceStudio</text>
+</svg>
